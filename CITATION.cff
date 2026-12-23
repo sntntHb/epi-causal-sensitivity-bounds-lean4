@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "Lean 4 Mathematical Formalization of Epidemiologic Causal Sensitivity Bounds: Cornfield–Ding–VanderWeele E-Values, Simpson Reversal, Misclassification Attenuation, and Manski Partial Identification"
+message: "If you use this Lean 4 mathematical formalization or verification suite, please cite it as below."
+type: software
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+    alias: sntntHb
+repository-code: "https://github.com/sntntHb/epi-causal-sensitivity-bounds-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-23"
+keywords:
+  - lean4
+  - formal-verification
+  - causal-inference
+  - mathematical-epidemiology
+  - e-value
+  - cornfield-inequality
+  - simpson-paradox
+  - misclassification-bias
+  - manski-bounds
+  - inverse-propensity-weighting

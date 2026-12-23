@@ -1,0 +1,40 @@
+{
+  "title": "Lean 4 Mathematical Formalization of Epidemiologic Causal Sensitivity Bounds: Cornfield–Ding–VanderWeele E-Values, Simpson Reversal, Misclassification Attenuation, and Manski Partial Identification",
+  "description": "<p>This repository provides a standalone, machine-checked <strong>Lean 4</strong> (<code>v4.36.0</code>, <code>Init</code>-only, zero external imports) mathematical formalization of classical theoretical theorems in <strong>epidemiologic causal inference and sensitivity analysis</strong>, covering unmeasured confounding bounds (Cornfield et al. 1959; Ding &amp; VanderWeele 2016; VanderWeele &amp; Ding 2017), Simpson's paradox (Simpson 1951), non-differential exposure misclassification attenuation (Bross 1954; Copeland et al. 1977), nonparametric partial identification under missing outcomes (Manski 1990), and inverse-propensity-weighting positivity variance floors (Horvitz &amp; Thompson 1952). It formalizes the exact algebraic and order-theoretic foundations of these statistical models and does not claim to resolve empirical or clinical questions in observational studies.</p><p>Over an arbitrary ordered field <code>K</code>, 21 domain theorems and 14 custom epidemiologic definitions are proved without assuming square roots or real-analysis axioms: (1) <code>ding_vanderweele_sharp_upper_bound</code> and <code>ding_vanderweele_equality_iff</code> prove the exact bias-factor bound <code>(1 + (r−1)p1)/(1 + (r−1)p0) ≤ (RR_EU·r)/(RR_EU + r − 1)</code> with equality iff <code>p1 = 1</code>, along with strict bivariate monotonicity, Cornfield's strict necessary bounds <code>RR_obs &lt; RR_EU ∧ RR_obs &lt; RR_UD</code>, E-value uniqueness (<code>evalue_unique</code>), the sharp linear sandwich <code>2·RR − 1 &lt; E &lt; 2·RR</code> (<code>evalue_linear_sandwich</code>), and min-max optimality (<code>evalue_minmax_optimality</code>); (2) <code>simpson_no_reversal_equal_allocation</code> and <code>simpson_reversal_exact_iff</code> characterize two-stratum Simpson reversal; (3) <code>nondiff_bayes_risk_diff_identity</code>, <code>attenuation_denominator_gap_identity</code>, <code>nondiff_misclassification_strict_attenuation</code>, and <code>nondiff_misclassification_sign_flip</code> prove strict attenuation toward the null whenever <code>Se + Sp &gt; 1</code> and sign reversal when <code>Se + Sp &lt; 1</code>; (4) <code>manski_sharp_ate_bounds</code>, <code>manski_bound_width_and_sign_iff</code>, <code>ipw_variance_factor_lower_bound</code> (<code>1/e + 1/(1−e) ≥ 4</code> iff <code>e = 1/2</code>), and <code>ipw_positivity_blowup</code> formalize partial identification and IPW overlap bounds. Five concrete exact-rational witnesses over <code>RatQ</code> verify canonical cases including <code>RR = 9/5 ↦ E = 3</code>, Cornfield's <code>RR = 9</code> smoking threshold, an explicit Simpson reversal cohort, and exact attenuation factor <code>70/99</code>.</p><p>All proofs compile cleanly with zero errors, zero warnings, zero <code>sorry</code>/<code>admit</code>/custom axioms (standard Lean axioms <code>[propext, Classical.choice, Quot.sound]</code> only), and are cross-checked by an independent 10,000-trial exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/epi-causal-sensitivity-bounds-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "formal-verification",
+    "causal-inference",
+    "mathematical-epidemiology",
+    "e-value",
+    "cornfield-inequality",
+    "simpson-paradox",
+    "misclassification-bias",
+    "manski-bounds",
+    "inverse-propensity-weighting"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1097/EDE.0000000000000457",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.7326/M16-2607",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1093/oxfordjournals.aje.a112408",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}
