@@ -9,6 +9,7 @@ authors:
 repository-code: "https://github.com/sntntHb/epi-causal-sensitivity-bounds-lean4"
 license: MIT
 version: "1.0.0"
+doi: "10.5281/zenodo.25557975"
 date-released: "2026-12-23"
 keywords:
   - lean4

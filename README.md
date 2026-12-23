@@ -1,6 +1,6 @@
 # Lean 4 Mathematical Formalization of Epidemiologic Causal Sensitivity Bounds: Cornfield–Ding–VanderWeele E-Values, Simpson Reversal, Misclassification Attenuation, and Manski Partial Identification
 
-[![Verify Lean 4](https://github.com/sntntHb/epi-causal-sensitivity-bounds-lean4/actions/workflows/verify-lean4.yml/badge.svg)](https://github.com/sntntHb/epi-causal-sensitivity-bounds-lean4/actions/workflows/verify-lean4.yml)
+[![Verify Lean 4](https://github.com/sntntHb/epi-causal-sensitivity-bounds-lean4/actions/workflows/verify-lean4.yml/badge.svg)](https://github.com/sntntHb/epi-causal-sensitivity-bounds-lean4/actions/workflows/verify-lean4.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25557975.svg)](https://doi.org/10.5281/zenodo.25557975)
 
 Standalone, zero-import **Lean 4** (`leanprover/lean4:v4.36.0`, `Init`-only) formalization of classical mathematical theorems in **epidemiologic causal inference and sensitivity analysis**.
 
@@ -40,3 +40,7 @@ python3 verify_all.py
 - Copeland, K. T. et al. (1977). *Bias due to misclassification in the estimation of relative risk*. American Journal of Epidemiology, 105(5):488–495. `doi:10.1093/oxfordjournals.aje.a112408`
 - Manski, C. F. (1990). *Nonparametric bounds on treatment effects*. American Economic Review, 80(2):319–323.
 - Horvitz, D. G. & Thompson, D. J. (1952). *A generalization of sampling without replacement from a finite universe*. JASA, 47(260):663–685.
+
+## Citation & Permanent Archive
+- **Zenodo Version DOI (`v1.0.0`):** [`10.5281/zenodo.25557975`](https://doi.org/10.5281/zenodo.25557975)
+- **Zenodo Concept DOI (all versions):** [`10.5281/zenodo.25557974`](https://doi.org/10.5281/zenodo.25557974)
